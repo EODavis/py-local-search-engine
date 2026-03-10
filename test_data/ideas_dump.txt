@@ -1,0 +1,12 @@
+Random project ideas - Davis
+==============================
+- Build a fuzzy search engine for local files (no external libs!)
+- Nigerian Pidgin NLP tokeniser
+- Forex momentum trading bot — OANDA API
+- Pipeline health monitor with email alerts
+- Automated soccer match prediction digest
+- WhatsApp data collector bot for language datasets
+- Portfolio OS that manages all 120 projects
+- Local search that ranks by recency + relevance
+- African language vitality scoring model
+- MLflow experiment tracker integration

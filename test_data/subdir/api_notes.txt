@@ -1,0 +1,12 @@
+API Integration Notes
+=====================
+OANDA REST API — used for Forex trading bot.
+Endpoint: https://api-fxtrade.oanda.com/v3/
+
+Key concepts:
+- instruments: currency pairs like EUR_USD, USD_NGN
+- granularity: M1, M5, H1, D
+- pipeline: fetch → transform → signal → order
+
+Authentication uses Bearer tokens. Store in .env — never commit!
+Pipeline runs on a cron schedule every 5 minutes.

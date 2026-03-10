@@ -1,0 +1,8 @@
+date,description,amount_ngn,category,status
+2025-01-05,Airtime top-up,500,Utilities,completed
+2025-01-07,Grocery run,12000,Food,completed
+2025-01-10,Uber ride,3200,Transport,completed
+2025-01-12,Data subscription,3500,Utilities,pending
+2025-01-15,Restaurant Lagos,8500,Food,completed
+2025-01-18,Freelance payment,-45000,Income,completed
+2025-01-20,Pipeline maintenance fee,15000,Operations,failed

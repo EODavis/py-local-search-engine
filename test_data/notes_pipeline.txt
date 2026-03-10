@@ -1,0 +1,7 @@
+Data Pipeline Notes
+===================
+The ETL pipeline ingests raw CSV files from the data lake.
+Each pipeline stage logs to a centralised logging system.
+We use a retry mechanism when the pipeline encounters errors.
+TODO: Add monitoring to the pipeline dashboard.
+See also: model_training.md
